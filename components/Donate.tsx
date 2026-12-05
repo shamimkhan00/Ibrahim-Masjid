@@ -6,7 +6,7 @@ import { QRCodeSVG } from 'qrcode.react';
 export default function Donate() {
     const [showQR, setShowQR] = useState(false);
 
-    const paymentData = "upi://pay?pa=khanmdrehan853-2@okhdfcbank&pn=MOHAMMAD%20REHAN%20KHAN&cu=INR&tn=Payment";
+    const paymentData = "upi://pay?pa=khanmdrehan853-2@okicici&pn=MOHAMMAD%20REHAN%20KHAN&cu=INR&tn=Payment";
     
     return (
         <section className="donate section" id="donate" aria-label="Donate to Ibrahim Masjid">
