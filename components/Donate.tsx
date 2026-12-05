@@ -54,7 +54,7 @@ export default function Donate() {
                                         Scan to Donate Any Amount
                                     </p>
                                     <p className="text-xs text-center text-gray-500 mt-1">
-                                        khanmdrehan853-2@okhdfcbank
+                                        khanmdrehan853-2@okicici
                                     </p>
                                 </div>
                             </div>
